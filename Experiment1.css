@@ -1,0 +1,213 @@
+
+/* =========================================
+   FULL STACK TECHNOLOGIES
+   EXPERIMENT NO: 01
+   External CSS Stylesheet
+========================================= */
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Header Section */
+header {
+    background: linear-gradient(135deg, #0f172a, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    color: #dbeafe;
+    margin: 5px 0;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #172554;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+/* Main Container */
+.container {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+/* Content Sections */
+section {
+    background-color: white;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s;
+}
+
+section:hover {
+    transform: translateY(-3px);
+}
+
+/* Main Headings */
+h2 {
+    color: #1d4ed8;
+    font-size: 23px;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+/* Sub Headings */
+h3 {
+    color: #1e40af;
+    font-size: 18px;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+/* Paragraphs */
+p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+/* Lists */
+ul, ol {
+    margin-left: 25px;
+    padding-left: 5px;
+}
+
+li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* Aim Section */
+.aim {
+    background-color: #eff6ff;
+    border-left: 5px solid #2563eb;
+    padding: 20px;
+    border-radius: 6px;
+    color: #1e3a8a;
+}
+
+/* Code Blocks */
+pre {
+    background-color: #0f172a;
+    color: #dbeafe;
+    padding: 18px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 15px 0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Links */
+a {
+    color: #2563eb;
+}
+
+a:hover {
+    color: #1e40af;
+}
+
+/* Footer */
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 35px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* Responsive Design - Tablets */
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
+
+/* Responsive Design - Mobile */
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 30px 12px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    section {
+        padding: 16px;
+    }
+
+    pre {
+        font-size: 12px;
+    }
+}
