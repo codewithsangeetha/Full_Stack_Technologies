@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 01 - FULL STACK TECHNOLOGIES</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #333;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #101e45, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+nav {
+    background: #172554;
+    padding: 14px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+.container {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+h2 {
+    color: #1d4ed8;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #1e40af;
+    margin-top: 15px;
+}
+
+ul, ol {
+    margin-left: 25px;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+pre {
+    background: #172554;
+    color: #dbeafe;
+    padding: 15px;
+    border-radius: 7px;
+    overflow-x: auto;
+    margin: 12px 0;
+}
+
+.aim {
+    background: #eff6ff;
+    padding: 18px;
+    border-left: 5px solid #2563eb;
+    border-radius: 5px;
+}
+
+footer {
+    background: #101e45;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+a {
+    color: #2563eb;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>FULL STACK TECHNOLOGIES</h1>
+    <p>Practical Record</p>
+    <p>EXPERIMENT NO: 01</p>
+    <p>Installation and Implementation of Web Technologies</p>
+</header>
+
+<nav>
+    <a href="#aim">Aim</a>
+    <a href="#requirements">Requirements</a>
+    <a href="#theory">Theory</a>
+    <a href="#procedure">Procedure</a>
+    <a href="#result">Result</a>
+</nav>
+
+<div class="container">
+
+<section>
+    <h2>Experiment Title</h2>
+    <h3>Study on Implementing and Installing Node.js,
+    Express.js, Angular, React.js and MongoDB</h3>
+</section>
+
+<section id="aim">
+    <h2>1. Aim</h2>
+    <div class="aim">
+        To study the installation, configuration and
+        implementation of Node.js, Express.js, Angular,
+        React.js and MongoDB for developing modern
+        web applications.
+    </div>
+</section>
+
+<section id="requirements">
+    <h2>2. Software Requirements</h2>
+    <ul>
+        <li>Operating System: Windows / Linux / macOS</li>
+        <li>Visual Studio Code</li>
+        <li>Node.js</li>
+        <li>npm (Node Package Manager)</li>
+        <li>Express.js</li>
+        <li>Angular CLI</li>
+        <li>React.js</li>
+        <li>MongoDB</li>
+        <li>Web Browser</li>
+    </ul>
+</section>
+
+<section id="theory">
+    <h2>3. Theory</h2>
+
+    <h3>3.1 Node.js</h3>
+    <p>
+        Node.js is an open-source, cross-platform JavaScript
+        runtime environment that allows JavaScript code to
+        execute outside a web browser. It is mainly used
+        for server-side application development.
+    </p>
+
+    <h3>3.2 Express.js</h3>
+    <p>
+        Express.js is a lightweight web application framework
+        built on Node.js. It is used to create web servers,
+        backend applications and REST APIs.
+    </p>
+
+    <h3>3.3 Angular</h3>
+    <p>
+        Angular is an open-source framework developed by
+        Google. It uses TypeScript and helps developers
+        create dynamic and interactive web applications.
+    </p>
+
+    <h3>3.4 React.js</h3>
+    <p>
+        React.js is an open-source JavaScript library
+        developed by Meta. It is used to build reusable
+        components and interactive user interfaces.
+    </p>
+
+    <h3>3.5 MongoDB</h3>
+    <p>
+        MongoDB is a NoSQL database management system.
+        It stores information in flexible, JSON-like
+        documents and is widely used in modern applications.
+    </p>
+</section>
+
+<section id="procedure">
+    <h2>4. Installation and Implementation</h2>
+
+    <h3>Step 1: Installing Node.js</h3>
+    <ol>
+        <li>Visit the official Node.js website.</li>
+        <li>Download the LTS version.</li>
+        <li>Install Node.js on your computer.</li>
+        <li>Open the terminal and verify installation.</li>
+    </ol>
+    <pre>
+node -v
+npm -v
+    </pre>
+
+    <h3>Step 2: Installing Express.js</h3>
+    <p>Create a project folder and initialize Node.js.</p>
+    <pre>
+mkdir myproject
+cd myproject
+npm init -y
+npm install express
+    </pre>
+
+    <h3>Step 3: Installing Angular</h3>
+    <p>Install Angular CLI and create a new application.</p>
+    <pre>
+npm install -g @angular/cli
+ng new my-angular-app
+cd my-angular-app
+ng serve
+    </pre>
+
+    <h3>Step 4: Installing React.js</h3>
+    <p>Create a React application using Vite.</p>
+    <pre>
+npm create vite@latest my-react-app -- --template react
+cd my-react-app
+npm install
+npm run dev
+    </pre>
+
+    <h3>Step 5: Installing MongoDB</h3>
+    <ol>
+        <li>Visit the official MongoDB website.</li>
+        <li>Download MongoDB Community Server.</li>
+        <li>Install MongoDB on your system.</li>
+        <li>Start the MongoDB service.</li>
+        <li>Use MongoDB Compass or MongoDB Shell to manage databases.</li>
+    </ol>
+</section>
+
+<section>
+    <h2>5. Applications</h2>
+    <ul>
+        <li><b>Node.js:</b> Server-side development.</li>
+        <li><b>Express.js:</b> Backend development and REST APIs.</li>
+        <li><b>Angular:</b> Dynamic web application development.</li>
+        <li><b>React.js:</b> Interactive user interface development.</li>
+        <li><b>MongoDB:</b> Database storage and management.</li>
+    </ul>
+</section>
+
+<section id="result">
+    <h2>6. Result</h2>
+    <p>
+        Thus, the study of implementing and installing
+        Node.js, Express.js, Angular, React.js and MongoDB
+        was completed successfully.
+    </p>
+</section>
+
+<section>
+    <h2>7. References</h2>
+    <ul>
+        <li><a href="https://nodejs.org/">Node.js Official Website</a></li>
+        <li><a href="https://expressjs.com/">Express.js Official Website</a></li>
+        <li><a href="https://angular.dev/">Angular Official Website</a></li>
+        <li><a href="https://react.dev/">React.js Official Website</a></li>
+        <li><a href="https://www.mongodb.com/">MongoDB Official Website</a></li>
+    </ul>
+</section>
+
+</div>
+
+<footer>
+    <p>FULL STACK TECHNOLOGIES</p>
+    <p>EXPERIMENT NO: 01</p>
+    <p>Designed using HTML and CSS</p>
+</footer>
+
+</body>
+</html>
